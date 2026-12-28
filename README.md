@@ -1,7 +1,12 @@
 # Hi, I'm Erfan 👋
 
-\<p align="center">   \<img     src="./git.webp"     alt="Coding animation"     style="width: 100%; max-width: 100%; display: inline-block;"   > \</p>
-
+<p align="center">
+  <img
+    src="./git.webp"
+    alt="Coding animation"
+    style="width: 100vw; max-width: 100%; display: inline-block;"
+  >
+</p>
 👨‍💻 I'm a Backend Developer focused on JavaScript and Node.js, building my skills in designing and developing server-side applications.
 
 🧠 I enjoy understanding how systems work under the hood, designing application architecture, and solving problems through clean and maintainable code.
