@@ -1,6 +1,17 @@
+
+ 
+ 
  <div align="center">
 
 # Hey, I'm Erfan 👋
+
+<p align="center">
+  <img
+    src="./git.webp"
+    alt="Coding animation"
+    style="width: 100vw; max-width: 100%; display: inline-block;"
+  >
+</p>
 
 ### Backend Developer | Node.js & JavaScript
 
