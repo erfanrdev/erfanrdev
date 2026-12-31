@@ -1,6 +1,6 @@
 
 
-\<div align="center">
+<div align="center">
 
 # Hey, I'm Erfan 👋
 
@@ -8,10 +8,10 @@
 
 Building backend applications, REST APIs, and real-time systems.
 
-\
 
 
-\</div>
+
+</div>
 
 ---
 
@@ -31,23 +31,23 @@ I'm a backend developer focused on building practical applications and understan
 
 ### Languages & Runtime
 
-\<p> \<img src="[https://skillicons.dev/icons?i=js,nodejs,python](https://skillicons.dev/icons?i=js,nodejs,python)" /> \</p>
+<p> <img src="[https://skillicons.dev/icons?i=js,nodejs,python](https://skillicons.dev/icons?i=js,nodejs,python)" /> </p>
 
 ### Backend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=express,postman](https://skillicons.dev/icons?i=express,postman)" /> \</p>
+<p> <img src="[https://skillicons.dev/icons?i=express,postman](https://skillicons.dev/icons?i=express,postman)" /> </p>
 
 ### Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
+</p>
 
 ### Tools & Environment
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
+</p>
 
 ---
 
@@ -64,18 +64,18 @@ I'm a backend developer focused on building practical applications and understan
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=erfanrdev&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=erfanrdev\&show_icons=true\&theme=github_dark\&hide_border=true)" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api?username=erfanrdev&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=erfanrdev&show_icons=true&theme=github_dark&hide_border=true)" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=erfanrdev&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=erfanrdev\&layout=compact\&theme=github_dark\&hide_border=true)" />
+<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=erfanrdev&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=erfanrdev&layout=compact&theme=github_dark&hide_border=true)" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Always Learning. Always Building. 🚀
 
-\</div>
+</div>
