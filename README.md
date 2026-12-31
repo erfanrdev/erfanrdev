@@ -1,15 +1,10 @@
-
-
-<div align="center">
+ <div align="center">
 
 # Hey, I'm Erfan 👋
 
 ### Backend Developer | Node.js & JavaScript
 
 Building backend applications, REST APIs, and real-time systems.
-
-
-
 
 </div>
 
@@ -19,46 +14,49 @@ Building backend applications, REST APIs, and real-time systems.
 
 I'm a backend developer focused on building practical applications and understanding how backend systems work.
 
-- 🌱 Currently improving my Node.js and backend development skills.
+- 🌱 Improving my Node.js and backend development skills.
 - ⚙️ Interested in API development and backend architecture.
 - 🔌 Exploring real-time communication with WebSockets.
 - 🗄️ Learning database design and optimization.
-- 🎯 Focused on writing clean, maintainable, and reliable code.
+- 🎯 Focused on writing clean and maintainable code.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages & Runtime
+**Languages & Runtime**
 
-<p> <img src="[https://skillicons.dev/icons?i=js,nodejs,python](https://skillicons.dev/icons?i=js,nodejs,python)" /> </p>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Backend Development
+**Backend Development**
 
-<p> <img src="[https://skillicons.dev/icons?i=express,postman](https://skillicons.dev/icons?i=express,postman)" /> </p>
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### Databases
+**Databases**
 
-<p>
-<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-</p>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Tools & Environment
+**Tools**
 
-<p>
-<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 📚 Currently Learning
 
-- Advanced Node.js concepts
-- Express.js and REST API development
-- WebSocket and Socket.IO
-- Authentication and Authorization
-- Database relationships and schema design
-- Backend architecture and application security
+- Advanced Node.js
+- Backend Architecture
+- WebSocket & Real-time Systems
+- Authentication & Authorization
+- Database Design
+- Backend Security
 
 ---
 
@@ -66,9 +64,9 @@ I'm a backend developer focused on building practical applications and understan
 
 <div align="center">
 
-<img height="165" src="[https://github-readme-stats.vercel.app/api?username=erfanrdev&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=erfanrdev&show_icons=true&theme=github_dark&hide_border=true)" />
+<img src="https://github-readme-stats.vercel.app/api?username=erfanrdev&show_icons=true&theme=github_dark&hide_border=true" height="170" alt="GitHub Stats" />
 
-<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=erfanrdev&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=erfanrdev&layout=compact&theme=github_dark&hide_border=true)" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erfanrdev&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Top Languages" />
 
 </div>
 
