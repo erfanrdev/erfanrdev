@@ -2,7 +2,7 @@
  
  
 
-# Hey, I'm Erfan 👋
+# Hey, I'm Erfan 👋 | Backend Developer | Node.js & JavaScript
 
 <p align="center">
   <img
@@ -12,13 +12,6 @@
   >
 </p>
 
-### Backend Developer | Node.js & JavaScript
-
-Building backend applications, REST APIs, and real-time systems.
-
-</div>
-
----
 
 ## 👨‍💻 About Me
 
@@ -38,7 +31,6 @@ I'm a backend developer focused on building practical applications and understan
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Backend Development**
 
@@ -70,20 +62,9 @@ I'm a backend developer focused on building practical applications and understan
 
 ---
 
-## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=erfanrdev&show_icons=true&theme=github_dark&hide_border=true" height="170" alt="GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erfanrdev&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Top Languages" />
-
-</div>
-
----
-
-<div align="center">
-
-### Always Learning. Always Building. 🚀
+### Life is Short And Progress is Slow.
 
 </div>
